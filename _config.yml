@@ -1,11 +1,9 @@
 title: Atomic Rocks
 description: Atomic Rocks makes small, careful apps and games.
-baseurl: /atomic_rocks
-url: https://ofmumu.github.io
+baseurl: ""
+url: https://atomic.rocks
 support_email: db@atomic.rocks
 defaults:
   - scope: { path: "" }
     values: { layout: default }
-  - scope: { path: "groups" }
-    values: { layout: groups }
-exclude: [README.md, tools]
+exclude: [README.md]

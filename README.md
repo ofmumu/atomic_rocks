@@ -1,14 +1,9 @@
 # Atomic Rocks: website
 
-The public site of Atomic Rocks. Served by GitHub Pages (Jekyll) at https://ofmumu.github.io/atomic_rocks/
+The public site of Atomic Rocks. Served by GitHub Pages (Jekyll) at https://atomic.rocks/ (the `CNAME` file; DNS:
+A and AAAA records for `@` to GitHub Pages at Namecheap).
 
-- `index.html`: the Atomic Rocks home page, one card per app (`_layouts/default.html`).
-- `groups/`: Atomic Groups (iPhone, Mac, Apple TV), with its own layout (`_layouts/groups.html`):
-  - `index.html`: what the app does, pictures on each platform, and how to use it.
-  - `faq.html`: built from the app repo's `Docs/FAQ.md` by `tools/faq.py`. After the FAQ changes, run
-    `python3 tools/faq.py ../AtomicAudio/Docs/FAQ.md > groups/faq.html`.
-  - `privacy.html` and `support.html`: the Privacy Policy and Support URLs for App Store Connect.
-  - `assets/img/`: screenshots from the app's DEBUG screenshot mode (`-screenshotDemo YES`): made-up devices and
-    groups, nothing from a real home.
-- `assets/style.css` is shared. A new app gets its own folder and layout, like `groups/`.
-- The contact address is `support_email` in `_config.yml`. Weep Hole has its own site (ofmumu/weephole).
+- `index.html`: the home page, one card per app (`_layouts/default.html`).
+- Each app has its own site: Atomic Groups at https://groups.atomic.rocks/ (repo ofmumu/atomic_groups), Weep Hole at
+  https://ofmumu.github.io/weephole/ (repo ofmumu/weephole).
+- The contact address is `support_email` in `_config.yml`.

@@ -1,4 +1,4 @@
-/* Atomic Audio: the app's own colors. Yellow means playing in the app, so here it marks what to press. */
+/* Atomic Groups: the app's own colors. Yellow means playing in the app, so here it marks what to press. */
 :root {
   --yellow: #f7cb46;
   --ink: #111;

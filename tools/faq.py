@@ -83,7 +83,7 @@ def main(path):
         elif question is not None:
             question["lines"].append(line)
 
-    print("---\ntitle: FAQ\ndescription: Questions and answers about Atomic Audio for iPhone, Mac and Apple TV.\n---")
+    print("---\ntitle: FAQ\ndescription: Questions and answers about Atomic Groups for iPhone, Mac and Apple TV.\n---")
     print("<!-- Made by tools/faq.py from the app's Docs/FAQ.md: edit that, then run the script again. -->")
     print('<article class="prose faq">\n  <h1>Questions and answers</h1>')
     print('  <nav class="toc" aria-label="Sections">' + " ".join(
@@ -94,7 +94,7 @@ def main(path):
             print(f'    <details id="{slug(q["title"])}">\n      <summary>{inline(q["title"])}</summary>')
             print(f'      <div class="answer">\n{blocks(q["lines"])}\n      </div>\n    </details>')
         print("  </section>")
-    print('  <p>Didn\'t find your answer? <a href="{{ \'/audio/support.html\' | relative_url }}">Contact support</a>.</p>')
+    print('  <p>Didn\'t find your answer? <a href="{{ \'/groups/support.html\' | relative_url }}">Contact support</a>.</p>')
     print("</article>")
 
 

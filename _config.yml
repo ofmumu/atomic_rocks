@@ -6,6 +6,6 @@ support_email: db@atomic.rocks
 defaults:
   - scope: { path: "" }
     values: { layout: default }
-  - scope: { path: "audio" }
-    values: { layout: audio }
+  - scope: { path: "groups" }
+    values: { layout: groups }
 exclude: [README.md, tools]

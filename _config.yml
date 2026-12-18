@@ -1,9 +1,11 @@
-title: Atomic Audio
-description: Play your Apple TV, HomePod, iPhone or Mac through any group of AirPlay speakers, with one tap. For iPhone, Mac and Apple TV.
+title: Atomic Rocks
+description: Atomic Rocks makes small, careful apps and games.
 baseurl: /atomic_rocks
 url: https://ofmumu.github.io
 support_email: db@atomic.rocks
 defaults:
   - scope: { path: "" }
     values: { layout: default }
+  - scope: { path: "audio" }
+    values: { layout: audio }
 exclude: [README.md, tools]

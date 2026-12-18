@@ -153,3 +153,20 @@ th { color: var(--muted); font-weight: 600; }
   .words div { grid-template-columns: 1fr; gap: 4px; }
   .gallery .phone { width: 70%; }
 }
+
+/* Atomic Rocks home */
+.studio { padding-top: 96px !important; }
+.studio h1 { font-size: clamp(48px, 9vw, 96px); margin-bottom: 12px; }
+.apps { display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 20px; padding-top: 24px !important; }
+.app-card {
+  display: flex; gap: 22px; align-items: flex-start; padding: 28px;
+  background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius);
+  color: var(--text); text-decoration: none; transition: border-color 0.15s, transform 0.15s;
+}
+.app-card:hover { border-color: var(--yellow); transform: translateY(-2px); }
+.app-card img { flex: none; border-radius: 22px; }
+.app-card img.pixel { image-rendering: pixelated; background: #e8e6df; padding: 12px; }
+.app-card h2 { font-size: 24px; margin: 0 0 6px; }
+.app-card p { margin: 0; color: var(--muted); }
+.app-card .platforms { margin-top: 10px; font-size: 14px; color: var(--yellow); }
+.studio-contact { text-align: center; color: var(--muted); padding-top: 8px !important; }

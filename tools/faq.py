@@ -94,7 +94,7 @@ def main(path):
             print(f'    <details id="{slug(q["title"])}">\n      <summary>{inline(q["title"])}</summary>')
             print(f'      <div class="answer">\n{blocks(q["lines"])}\n      </div>\n    </details>')
         print("  </section>")
-    print('  <p>Didn\'t find your answer? <a href="{{ \'/support.html\' | relative_url }}">Contact support</a>.</p>')
+    print('  <p>Didn\'t find your answer? <a href="{{ \'/audio/support.html\' | relative_url }}">Contact support</a>.</p>')
     print("</article>")
 
 

@@ -3,24 +3,20 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{% if page.title %}{{ page.title }} · {% endif %}Atomic Audio</title>
+<title>{% if page.title %}{{ page.title }} · {% endif %}Atomic Rocks</title>
 <meta name="description" content="{{ page.description | default: site.description }}">
 <meta name="color-scheme" content="dark">
-<meta property="og:title" content="{{ page.title | default: 'Atomic Audio' }}">
+<meta property="og:title" content="{{ page.title | default: 'Atomic Rocks' }}">
 <meta property="og:description" content="{{ page.description | default: site.description }}">
-<meta property="og:image" content="{{ '/assets/img/card.jpg' | absolute_url }}">
-<meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="{{ '/assets/img/icon.png' | relative_url }}">
-<link rel="apple-touch-icon" href="{{ '/assets/img/icon.png' | relative_url }}">
+<link rel="icon" href="{{ '/assets/img/atomic-audio-icon.png' | relative_url }}">
 <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
 </head>
 <body>
 <header class="top">
-  <a class="brand" href="{{ '/' | relative_url }}"><img src="{{ '/assets/img/icon.png' | relative_url }}" alt="" width="32" height="32">Atomic Audio</a>
+  <a class="brand" href="{{ '/' | relative_url }}">Atomic Rocks</a>
   <nav>
-    <a href="{{ '/#how' | relative_url }}">How it works</a>
-    <a href="{{ '/faq.html' | relative_url }}"{% if page.url == '/faq.html' %} aria-current="page"{% endif %}>FAQ</a>
-    <a href="{{ '/support.html' | relative_url }}"{% if page.url == '/support.html' %} aria-current="page"{% endif %}>Support</a>
+    <a href="{{ '/#apps' | relative_url }}">Apps</a>
+    <a href="mailto:{{ site.support_email }}">Contact</a>
   </nav>
 </header>
 <main>
@@ -28,12 +24,11 @@
 </main>
 <footer class="bottom">
   <nav>
-    <a href="{{ '/faq.html' | relative_url }}">FAQ</a>
-    <a href="{{ '/support.html' | relative_url }}">Support</a>
-    <a href="{{ '/privacy.html' | relative_url }}">Privacy Policy</a>
+    <a href="{{ '/audio/' | relative_url }}">Atomic Audio</a>
+    <a href="https://ofmumu.github.io/weephole/">Weep Hole</a>
     <a href="mailto:{{ site.support_email }}">{{ site.support_email }}</a>
   </nav>
-  <p>© 2026 Atomic Rocks. Apple TV, HomePod, iPhone, Mac and AirPlay are trademarks of Apple Inc. Atomic Audio is not made or endorsed by Apple.</p>
+  <p>© 2026 Atomic Rocks.</p>
 </footer>
 </body>
 </html>
